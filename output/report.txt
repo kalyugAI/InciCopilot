@@ -1,14 +1,26 @@
 **Summary**
-The system is experiencing a Kubernetes pod in a `CrashLoopBackOff` state. This condition was preceded by high memory usage, leading to the container being terminated due to an Out Of Memory (OOMKilled) error. The pod then attempted to restart, but failed and entered a back-off state before ultimately settling into `CrashLoopBackOff`. This exact sequence of events matches a known historical incident.
+
+The `incident-copilot` deployment is currently experiencing a critical issue where a pod reached 97% memory usage, was subsequently terminated due to an Out Of Memory (OOMKilled) error, and is now stuck in a CrashLoopBackOff state. This sequence of events, including the specific deployment name and the detailed log messages, is an exact match for a previously resolved incident.
 
 **Matched Incident IDs**
-KAN-2
+
+*   KAN-1
 
 **Confidence**
-100%
+
+High
 
 **Suggested Fix**
-Restart the POD.
+
+Based on the resolution of historical incident KAN-1, the following steps are recommended:
+
+1.  **Adjust Resource Limits:** Update the `incident-copilot` deployment specification to increase the memory resources. Specifically, raise the memory request to `512Mi` and the memory limit to `1Gi`.
+2.  **Roll Out Deployment:** Apply the updated deployment to reflect the new resource limits.
+3.  **Monitor Pod Status:** Confirm that all pods for `incident-copilot` are running successfully and that memory usage stabilizes below the new limit (e.g., around 60-70%).
+4.  **Implement Preventative Measures:**
+    *   Add an alert that triggers when memory usage for `incident-copilot` pods (or any pod) exceeds 80% of its allocated limit.
+    *   Review resource limits for other critical services within the `production` namespace to proactively identify and prevent similar OOM-related incidents.
 
 **References**
-KAN-2: Kubernetes pods entering CrashLoopBackOff after memory spike
+
+*   KAN-1: Kubernetes Pods entering CrashLoopBackOff after memory spike

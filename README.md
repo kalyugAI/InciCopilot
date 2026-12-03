@@ -1,47 +1,61 @@
-# resolvai
+# InciCopilot 
 
-# 🚀 Need Help Deploying ResolveAI?
+**AI-Powered Incident Investigation & Troubleshooting Assistant for DevOps and SRE Teams**
 
-License & Usage
-✅ Free for personal learning, experimentation, and individual integration use
-❌ Not free for commercial redistribution, resale, or company-wide production deployment
-💼 Commercial use and enterprise deployment require a paid license or support agreement
+InciCopilot helps engineering teams investigate incidents faster by leveraging AI to analyze incident information, identify potential root causes, and suggest actionable remediation steps.
 
-👉 Book a Free 15-Minute Deployment Assessment
+---
 
-If you'd like a production-ready deployment without spending hours configuring infrastructure, I offer a guided installation package.
+## 🚀 Deployment & Usage
 
-## Book a Free Deployment Assessment
+### License & Usage
 
-Included:
+- ✅ Free for personal learning, experimentation, and individual integration.
+- ❌ Commercial redistribution, resale, or company-wide production deployment is not permitted under the free-use terms.
+- 💼 Commercial use and enterprise deployment require a separate commercial license or support agreement.
 
-* 1-on-1 deployment session
-* Environment configuration
-* LLM/API integration guidance
-* Jira integration*
-* Basic troubleshooting
-* Source code handover
+Please contact me to discuss commercial licensing and deployment options.
 
-Ideal for:
+---
 
-* Engineering teams evaluating AI adoption
-* DevOps engineers building internal AI tooling
-* Managers needing a working AI proof-of-concept quickly
+## 💼 Guided Deployment & Commercial Setup
 
-## Optional Services
+Want to get InciCopilot running without spending hours configuring your environment?
 
-### Business Deployment
+I offer a **free 15-minute deployment assessment** to understand your requirements and explore the best deployment approach for your team.
 
-Custom pricing
+### What's Included in Guided Deployment
 
-* Custom integrations
-* SSO/Auth integration
-* Production hardening
-* Knowledge base ingestion
-* Internal deployment support
+- Environment and deployment configuration
+- LLM / API integration guidance
+- Jira integration assistance
+- Basic troubleshooting and setup support
+- Source code handover
+- Guidance for internal AI tooling adoption
 
-Contact:
-kalyugrishiai@gmail.com
-kalyugrishi@gmail.com
+### Who Is It For?
 
-Book a deployment session today.
+- DevOps and SRE engineers exploring AI-powered incident management
+- Engineering teams evaluating AI adoption
+- Organizations building internal incident investigation tools
+- Engineering managers looking for a practical AI proof of concept
+
+---
+
+## 📩 Contact & Deployment Assessment
+
+Interested in deploying InciCopilot or exploring commercial licensing?
+
+**Email:** 
+- kalyugai.connect@gmail.com 
+- kalyugrishiai@gmail.com
+- kalyugrishi@gmail.com
+
+**Book a Free 15-Minute Deployment Assessment**
+
+Let's explore how InciCopilot can fit into your engineering workflow.
+
+---
+
+*InciCopilot — Smarter Incident Investigation. Faster Troubleshooting.*
+

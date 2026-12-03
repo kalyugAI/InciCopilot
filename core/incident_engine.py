@@ -2,7 +2,9 @@ import os
 import re
 
 from dotenv import load_dotenv
-from openai import OpenAI
+#from openai import OpenAI
+from langfuse.openai import OpenAI
+from langfuse import get_client
 
 from connectors.local_connector import load_local
 from connectors.jira_connector import fetch_jira
