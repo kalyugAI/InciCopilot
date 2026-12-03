@@ -1,4 +1,6 @@
 # InciCopilot 
+<small>A Kalyug AI product by Kalyug Rishi</small>
+
 
 **AI-Powered Incident Investigation & Troubleshooting Assistant for DevOps and SRE Teams**
 
