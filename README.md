@@ -10,7 +10,7 @@ InciCopilot helps engineers investigate incidents faster. Paste your logs or an 
 
 - Analyzes logs or incident descriptions and returns a summary, probable root cause, confidence and suggested fix.
 - Matches similar past incidents from your own history (`data/incidents.json`).
-- Optionally searches related tickets in Jira.
+- Integrated tool searches like JIRA for related tickets.
 - When nothing matches, gives an AI recommendation and clearly labels it as such.
 - Generates a downloadable report for your post-incident review.
 - Optionally traces every AI call with Langfuse (prompt, response, tokens, cost, latency).
