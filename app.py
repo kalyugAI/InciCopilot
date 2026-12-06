@@ -12,11 +12,11 @@ from core.report_generator import save
 
 st.set_page_config(
     page_title=
-    "ResolvAI"
+    "InciCopilot"
 )
 
 st.title(
-    "ResolvAI"
+    "InciCopilot"
 )
 
 logs = (

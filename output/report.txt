@@ -1,26 +1,24 @@
+**Source:** AI recommendation (no historical match found)
+
 **Summary**
+At 2026-05-24T09:12:03Z, the `checkout-service` experienced an outage when calling the `inventory-api`, resulting in HTTP 503 errors and eventual circuit breaker tripping. The underlying trigger was an expired TLS certificate on the `inventory-api` side, which caused the TLS handshake to fail. Automated certificate renewal (`cert-manager`) is currently stalled due to a pending DNS-01 challenge.
 
-The `incident-copilot` deployment is currently experiencing a critical issue where a pod reached 97% memory usage, was subsequently terminated due to an Out Of Memory (OOMKilled) error, and is now stuck in a CrashLoopBackOff state. This sequence of events, including the specific deployment name and the detailed log messages, is an exact match for a previously resolved incident.
-
-**Matched Incident IDs**
-
-*   KAN-1
+**Root Cause**
+The TLS certificate utilized by `inventory-api` expired at `2026-05-24T06:29:59Z`, predating the request timestamp (`2026-05-24T09:12:03Z`). Although `cert-manager` attempted a renewal, the process is stuck in a `challenge pending (dns-01)` state—likely pointing to a blocked DNS propagation, missing IAM permissions for the DNS provider, or a misconfigured webhook/solver. Consequently, mutual TLS or standard client-side verification rejected the connection, leading to cascading checkout failures.
 
 **Confidence**
+High (Direct log evidence confirms expired certificate and failed DNS-01 challenge).
 
-High
-
-**Suggested Fix**
-
-Based on the resolution of historical incident KAN-1, the following steps are recommended:
-
-1.  **Adjust Resource Limits:** Update the `incident-copilot` deployment specification to increase the memory resources. Specifically, raise the memory request to `512Mi` and the memory limit to `1Gi`.
-2.  **Roll Out Deployment:** Apply the updated deployment to reflect the new resource limits.
-3.  **Monitor Pod Status:** Confirm that all pods for `incident-copilot` are running successfully and that memory usage stabilizes below the new limit (e.g., around 60-70%).
-4.  **Implement Preventative Measures:**
-    *   Add an alert that triggers when memory usage for `incident-copilot` pods (or any pod) exceeds 80% of its allocated limit.
-    *   Review resource limits for other critical services within the `production` namespace to proactively identify and prevent similar OOM-related incidents.
+**AI Recommendation**
+1. **Immediate Mitigations:** 
+   - Manually intervene in `cert-manager` or issue an emergency self-signed/CA certificate to restore `inventory-api` availability immediately.
+   - Force-trigger the DNS-01 challenge reconciliation (e.g., `kubectl cert-manager renew inventory-tls -n production`).
+2. **Preventative Actions:**
+   - Investigate the `cert-manager` controller logs to determine why the DNS-01 challenge is hanging (verify DNS provider API credentials, rate limits, or external DNS propagation issues).
+   - Implement proactive alerting for certificate expiration (e.g., alert when certificates have < 7 days remaining) to catch renewal failures before they cause customer-facing outages.
 
 **References**
+- Kubernetes cert-manager troubleshooting guide (DNS-01 validation).
+- RFC 5246 (The Transport Layer Security (TLS) Protocol Version 1.2 / Certificate Verification).
 
-*   KAN-1: Kubernetes Pods entering CrashLoopBackOff after memory spike
+*Note: No historical match found.*

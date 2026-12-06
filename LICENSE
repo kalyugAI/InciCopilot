@@ -1,0 +1,47 @@
+InciCopilot Starter License (Personal Learning and Prototyping)
+
+Copyright (c) 2026 [YOUR NAME OR BUSINESS NAME]. All rights reserved.
+
+This software, together with its guides, videos, sample data and
+documentation (the "Software"), is licensed, not sold.
+
+1. WHAT YOU MAY DO
+   The person who legitimately obtained this copy (the "Licensee") may:
+   a. Run and modify the Software for personal learning, evaluation and
+      prototyping, including inside the Licensee's own organization for
+      evaluation purposes.
+   b. Use it as the basis of a personal portfolio project, with credit:
+      "Based on InciCopilot by Kalyug AI".
+
+2. WHAT YOU MAY NOT DO WITHOUT WRITTEN PERMISSION
+   a. Sell, resell, rent, sublicense or otherwise commercialize the
+      Software, or any modified version of it.
+   b. Share, publish or upload the Software, the source code, the guides,
+      the videos or any copy of them (for example on GitHub, Telegram,
+      file-sharing sites, or other course platforms).
+   c. Offer the Software, or a service built mainly on it, to third
+      parties.
+   d. Use the names InciCopilot, Kalyug AI or Kalyug Rishi, or related
+      logos, to market any other product or service.
+   e. Remove or change copyright, license or attribution notices.
+
+   GitHub's own terms of service let you view and fork this repository
+   within GitHub. That does not give you the rights listed in section 2.
+
+3. PRODUCTION AND TEAM USE
+   Deploying the Software for production use by a team or company
+   requires a separate commercial arrangement. Contact: [YOUR EMAIL].
+
+4. NO WARRANTY
+   The Software is provided "as is", without warranty of any kind. The AI
+   output is a suggestion only; an engineer must review every
+   recommendation before acting on it. You are responsible for LLM costs
+   and for the data you put into the Software.
+
+5. LIMITATION OF LIABILITY
+   To the maximum extent permitted by law, the author is not liable for
+   any damages arising from the use of the Software.
+
+6. TERMINATION
+   This license ends automatically if you breach it. On termination you
+   must delete all copies of the Software.
