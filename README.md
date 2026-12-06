@@ -96,6 +96,6 @@ This is source-available software, not open source. See [LICENSE](LICENSE) for t
 
 Email: kalyugai.connect@gmail.com
 
-InciCopilot™ and Kalyug AI™ are names used by [YOUR NAME OR BUSINESS NAME]. Please do not use them to market other products or services.
+InciCopilot powered by Kalyug AI |  A Product of Kalyug Rishi™. Please do not use them to market other products or services.
 
 *InciCopilot: smarter incident investigation, faster troubleshooting.*
